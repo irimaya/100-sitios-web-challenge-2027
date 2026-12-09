@@ -1,0 +1,60 @@
+
+/* =================================
+   100 Sitios Web Challenge 2027
+   Project: 01 - Restaurant Website
+   Author: Irina Delgado
+   Created: January 1st, 2027
+   Updated: January 1st, 2027
+================================= */
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Root Variables */
+:root {
+    --primary-color: #222222;
+    --secondary-color: #f4f4f4;
+    --text-color: #333333;
+
+    --font-primary: Arial, sans-serif;
+}
+
+/* Base Styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-primary);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Layout */
+.container {
+    width: min(90%, 1200px);
+    margin-inline: auto;
+}
+
+/* Sections */
+section {
+    padding: 4rem 0;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+
+}
